@@ -10,7 +10,7 @@
 
 [LLVM19.1.1](https://github.com/llvm/llvm-project/releases/tag/llvmorg-19.1.1)
 
-[ohos patch](https://github.com/Mirlongue/llvm-project/commit/c4b0f893599cf009bcc7cecb12d6c6ddf88eb0f1)
+[ohos patch](https://github.com/Mirlongue/llvm-project/commit/216d935d53be4f96b04b08ec2113eb57e187555a)
 
 
 
